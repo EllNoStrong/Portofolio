@@ -8,15 +8,20 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@1,6..96,500&family=Manrope:wght@400;500;600&family=Poppins:wght@600;700&display=swap" rel="stylesheet">
-<link rel="preload" as="image" href="mercedes-f1.webp">
 <link rel="stylesheet" href="style.css">
 </head>
 <body class="loading">
 
-<!-- PRELOADER: mobil F1 melaju sambil hitungan 0-100 -->
+<!-- INTRO: tampilan jendela bidik kamera, fokus mengunci, lalu rana terbuka -->
 <div class="loader" id="loader">
-  <img class="f1" src="mercedes-f1.webp" alt="">
-  <div class="load-box"><p class="load-name">Marcellino Rafael</p><p class="load-num" id="num">0</p></div>
+  <div class="half top"></div><div class="half bot"></div>
+  <div class="vf" id="vf"><i></i><i></i><i></i><i></i></div>
+  <div class="load-box">
+    <p class="load-name">Marcellino Rafael</p>
+    <p class="load-num" id="num">0</p>
+    <p class="load-meta">ISO 100 · f/1.8 · 1/250</p>
+  </div>
+  <div class="flash"></div>
 </div>
 <div class="cursor" id="cursor" aria-hidden="true"></div>
 

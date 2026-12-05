@@ -3,19 +3,21 @@ const $ = (s, r = document) => r.querySelector(s);
 const $$ = (s, r = document) => [...r.querySelectorAll(s)];
 $('#yr').textContent = new Date().getFullYear();
 
-// ===== PRELOADER: hitung 0-100 sambil mobil F1 melaju =====
-const num = $('#num'), loader = $('#loader');
+// ===== INTRO KAMERA: hitung 0-100, fokus mengunci, rana terbuka =====
+const num = $('#num'), loader = $('#loader'), vf = $('#vf');
 let t0;
 const tick = t => {
   t0 ??= t;
   const p = Math.min((t - t0) / 2400, 1);
   num.textContent = Math.round(p * 100);
+  if (p > .88) vf.classList.add('lock');          // fokus mengunci (kotak jadi hijau tosca)
   if (p < 1) return requestAnimationFrame(tick);
+  loader.classList.add('shot');                   // kilatan rana
   setTimeout(() => {
-    loader.classList.add('done');
+    loader.classList.add('done');                 // rana terbuka ke atas dan bawah
     document.body.classList.replace('loading', 'loaded');
-    setTimeout(() => loader.remove(), 1100);
-  }, 250);
+    setTimeout(() => loader.remove(), 1300);
+  }, 300);
 };
 requestAnimationFrame(tick);
 
