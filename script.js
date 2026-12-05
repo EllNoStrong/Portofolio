@@ -58,3 +58,6 @@ $$('.work').forEach(w => {
 });
 lb.addEventListener('click', e => { if (!e.target.closest('img')) lb.close(); });
 lb.addEventListener('close', () => { lbc.innerHTML = ''; });
+
+// ===== TOOLKIT: hitung jumlah tool otomatis =====
+$('#tkcount').textContent = $$('.tool').length + ' tools · ' + $$('.tk-row').length + ' disciplines';

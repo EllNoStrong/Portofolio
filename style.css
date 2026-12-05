@@ -122,3 +122,18 @@ dialog[open]{animation:zoom .3s ease}
   *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
   .hero-name b{transform:none}.portrait,.chip,.rv{opacity:1;transform:none}
 }
+
+/* ===== TOOLKIT ===== */
+.tk-head{display:flex;justify-content:space-between;align-items:flex-end;flex-wrap:wrap;gap:.5rem 1rem;margin-bottom:1.2rem}
+.tk-head h2{margin-bottom:0}
+.tk-count{font:600 .75rem ui-monospace,Consolas,monospace;letter-spacing:.15em;text-transform:uppercase;color:var(--muted)}
+.tk-row{display:grid;gap:.9rem;padding:1.4rem 0;border-top:1px solid var(--line)}
+.tk-label{font:600 .72rem ui-monospace,Consolas,monospace;letter-spacing:.18em;text-transform:uppercase;color:var(--teal);align-self:center}
+.tk-list{list-style:none;padding:0;display:flex;flex-wrap:wrap;gap:.7rem}
+.tool{display:inline-flex;align-items:center;gap:.7rem;padding:.5rem 1.1rem .5rem .5rem;border:1px solid var(--line);border-radius:8px;background:rgba(255,255,255,.03);font:600 .92rem var(--head);transition:transform .25s,border-color .25s,background .25s}
+.tool:hover{transform:translateY(-3px);border-color:var(--accent);background:rgba(230,211,168,.08)}
+.tool .ic{width:38px;height:38px;border-radius:8px;background:#fff;display:grid;place-items:center;flex:none}
+.tool .ic img{width:24px;height:24px;display:block}
+.tool .arrow{color:var(--accent);margin-left:.1rem}
+a.tool{cursor:pointer}
+@media(min-width:760px){.tk-row{grid-template-columns:170px 1fr}}
