@@ -49,7 +49,7 @@ fit();
 const lb = $('#lb'), lbc = $('#lbc');
 $$('.work').forEach(w => {
   const img = $('img', w);
-  img.addEventListener('error', () => { img.remove(); w.classList.add('empty'); });
+  img.addEventListener('error', () => { w.dataset.missing = img.getAttribute('src'); img.remove(); w.classList.add('empty'); });
   w.addEventListener('click', () => {
     if (!$('img', w)) return;
     lbc.innerHTML = '<img src="' + img.src + '" alt="' + img.alt + '">';

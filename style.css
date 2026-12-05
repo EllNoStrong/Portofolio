@@ -95,6 +95,7 @@ h2{font:700 clamp(2rem,5.5vw,3.6rem)/1.1 var(--head);letter-spacing:-.02em;margi
 .work img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .6s,filter .6s;filter:grayscale(.25)}
 .work:hover img{transform:scale(1.06);filter:none}
 .work.empty{border:1px dashed var(--line)}
+.work.empty::after{content:"File tidak ditemukan: " attr(data-missing);display:grid;place-items:center;height:100%;padding:1rem;text-align:center;color:var(--muted);font-size:.85rem;word-break:break-all}
 
 /* CONTACT */
 .contact{text-align:center;padding-bottom:4rem}
